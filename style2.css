@@ -1,0 +1,17 @@
+#pics {
+    display: flex;
+    gap:12px;
+    width: 100px;
+    height: 100px;
+}
+
+#favorites > img{
+    /*display:flex;*/
+    padding: 7px;
+    /*gap:20px;*/
+    width: 100px;
+    height: 100px;
+    /*border: 2px;
+    color: green;*/
+    border: 2px solid green;
+}
